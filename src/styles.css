@@ -1,0 +1,13 @@
+.flex-container {
+  display: flex; 
+  gap: 1em; 
+}
+.flex-child {
+    flex: 1;
+    padding: .5em .5em;
+    background-color:fuchsia;
+}
+.input-form {
+    box-sizing: border-box;
+    width: 100%;
+}
