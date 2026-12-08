@@ -2,6 +2,33 @@ body {
   background-color: #ECC8AF;
 }
 
+nav {
+  background-color: #E7AD99;
+  border-radius: .5em;
+  box-shadow: .3em .3em #CE796B;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+}
+nav li {
+  flex: 1;
+}
+
+nav a {
+    display: block;
+    padding: 14px 20px;
+    text-align: center; 
+    color: black;
+    text-decoration: none;
+}
+
+
+h1 {
+  margin-bottom: .4em;
+}
+
 .noto-sans-elbasan-regular {
   font-family: "Noto Sans Elbasan", sans-serif;
 }

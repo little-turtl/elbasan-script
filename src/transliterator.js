@@ -74,23 +74,85 @@ function dictionaryRetriever(language){
     "z": "\u{10523}",
     "zh": "\u{10524}"
     }
+    var elbasanLatin = {
+    "\u{10500}": "a",
+    "\u{10501}": "b",
+    "\u{10502}": "c",
+    "\u{10503}": "ç",
+    "\u{10504}": "d",
+    "\u{10505}": "nd",
+    "\u{10506}": "dh",
+    "\u{10507}" : "e",
+    "\u{10508}": "ë",
+    "\u{10509}": "f",
+    "\u{1050A}": "g",
+    "\u{1050B}": "gj",
+    "\u{1050C}": "h",
+    "\u{1050D}": "i",
+    "\u{1050E}": "j",
+    "\u{1050F}": "k",
+    "\u{10510}": "l",
+    "\u{10511}": "ll",
+    "\u{10512}": "m",
+    "\u{10513}": "n",
+    "\u{10514}": "ng",
+    "\u{10515}": "nj",
+    "\u{10516}": "o",
+    "\u{10517}": "p",
+    "\u{10518}": "q",
+    "\u{10519}": "r",
+    "\u{1051A}": "rr",
+    "\u{1051B}": "s",
+    "\u{1051C}": "sh",
+    "\u{1051D}": "t",
+    "\u{1051E}": "th",
+    "\u{1051F}": "u",
+    "\u{10520}": "v",
+    "\u{10521}": "x",
+    "\u{10503}": "xh",
+    "\u{10522}": "y",
+    "\u{10523}": "z",
+    "\u{10524}": "zh"
+    }
     if (language == "latin"){
         return latinElbasan;
     }
+    else {
+        return elbasanLatin;
+    }
 }
 
-const form = document.querySelector("#latin-form");
+const formLatin = document.querySelector("#latin-form");
 const latinText = document.querySelector("#latin-text");
-var output = document.querySelector("#transliterated-elbasan-text");
+var outputElbasan = document.querySelector("#transliterated-elbasan-text");
 
-form.addEventListener("submit", function (event){
+const formElbasan = document.querySelector("#elbasan-form");
+const elbasanText = document.querySelector("#elbasan-text");
+var outputLatin = document.querySelector("#transliterated-latin-text");
+
+if (formLatin){
+    formLatin.addEventListener("submit", function (event){
     event.preventDefault();
 
-    var rawText = latinText.value;
-    var lines = rawText.split("\n");
+    var rawTextLatin = latinText.value;
+    var linesLatin = rawTextLatin.split("\n");
 
-    var outputText = latinToElbasan(dictionaryRetriever("latin"), lines);
-    console.log("Output text: " + outputText)
-    output.value = outputText;
+    var outputTextLatin = latinToElbasan(dictionaryRetriever("latin"), linesLatin);
+    console.log("Output text: " + outputTextLatin)
+    outputElbasan.value = outputTextLatin;
 
 });
+}
+
+if (formElbasan){
+    formElbasan.addEventListener("submit", function (event){
+    event.preventDefault();
+
+    var rawTextElbasan = elbasanText.value;
+    var linesElbasan = rawTextElbasan.split("\n");
+
+    var outputTextElbasan = latinToElbasan(dictionaryRetriever("elbasan"), linesElbasan);
+    console.log("Output text: " + outputTextElbasan);
+    outputLatin.value = outputTextElbasan;
+})
+}
