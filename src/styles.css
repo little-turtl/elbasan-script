@@ -1,3 +1,4 @@
+    /* Colors: ECC8AF E7AD99 CE796B CE796B 565254 */
 body {
   background-color: #ECC8AF;
 }
@@ -38,34 +39,16 @@ h1 {
   box-shadow: .3em .3em #CE796B;
 }
 .btn-custom {
-  /* 1. Normal state colors */
   --bs-btn-color: #ffffff;
   --bs-btn-bg: #CE796B;
   --bs-btn-border-color: #CE796B;
 
-  /* 2. Hover state colors */
   --bs-btn-hover-color: #ffffff;
   --bs-btn-hover-bg: #c26c5f;
   --bs-btn-hover-border-color: #c26c5f;
 
-  /* 3. Focus / Active (click) state colors */
-  --bs-btn-focus-shadow-rgb: 111, 66, 193; /* Used for the glowing ring */
+  --bs-btn-focus-shadow-rgb: 111, 66, 193; 
   --bs-btn-active-color: #ffffff;
   --bs-btn-active-bg: #c26c5f;
   --bs-btn-active-border-color: #c26c5f;
 }
-
-/*
-.flex-container {
-  display: flex; 
-  gap: 1em; 
-}
-.flex-child {
-    flex: 1;
-    padding: .5em .5em;
-    background-color:#ECC8AF;
-}
-.input-form {
-    box-sizing: border-box;
-    width: 100%;
-}*/

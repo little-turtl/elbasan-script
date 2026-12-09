@@ -74,6 +74,7 @@ function dictionaryRetriever(language){
     "z": "\u{10523}",
     "zh": "\u{10524}"
     }
+    
     var elbasanLatin = {
     "\u{10500}": "a",
     "\u{10501}": "b",
@@ -138,7 +139,6 @@ if (formLatin){
     var linesLatin = rawTextLatin.split("\n");
 
     var outputTextLatin = latinToElbasan(dictionaryRetriever("latin"), linesLatin);
-    console.log("Output text: " + outputTextLatin)
     outputElbasan.value = outputTextLatin;
 
 });
@@ -152,7 +152,6 @@ if (formElbasan){
     var linesElbasan = rawTextElbasan.split("\n");
 
     var outputTextElbasan = latinToElbasan(dictionaryRetriever("elbasan"), linesElbasan);
-    console.log("Output text: " + outputTextElbasan);
     outputLatin.value = outputTextElbasan;
 })
 }
